@@ -27,3 +27,4 @@ Mở `index.html` bằng trình duyệt, hoặc chạy `netlify dev` để thử
 - Bật thông báo email khi có đơn đặt xe: Netlify → Forms → Form notifications.
 
 Yêu cầu gốc: `docs/YEU-CAU.md`.
+
