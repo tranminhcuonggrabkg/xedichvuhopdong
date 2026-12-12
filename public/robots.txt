@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://taxidienrachgia.id.vn/sitemap.xml
+Sitemap: https://xedichvuhopdong.id.vn/sitemap.xml
